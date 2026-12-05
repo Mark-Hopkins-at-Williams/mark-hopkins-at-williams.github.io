@@ -120,7 +120,7 @@
             },
             "mon": [
                 {
-                    "type": "jlecture",
+                    "type": "lecture",
                     "title": "arithmetic",
                     "release": "Feb 16 2026",
                     "link": "lectures/arithmetic.pdf"
@@ -132,7 +132,7 @@
                     "link": "https://docs.google.com/document/d/1CyfQz_bWbe1Ilaa4B-p6kTWVtHpWxib3GkljB3m7cRo/edit?usp=sharing"
                 },
                 {
-                    "type": "jlecture",
+                    "type": "lecture",
                     "title": "variables",
                     "release": "Feb 16 2026",
                     "link": "lectures/variables.pdf"

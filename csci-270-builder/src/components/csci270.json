@@ -245,9 +245,9 @@
             "lab": {
                 "id": "lab-3",
                 "title": "oral exam 1",
-                "release": "",
-                "due": "",
-                "link": ""
+                "release": "Feb 26 2026",
+                "due": "Feb 26 2026",
+                "link": "https://docs.google.com/document/d/1nny44sbystK94l2x82nEbDDJqrfGty68zCmpLTAdBHY/edit?usp=sharing"
             },
             "mon": [
                 {
@@ -742,24 +742,24 @@
             "week": 13,
             "lab": {
                 "id": "lab-11",
-                "title": "wordle",
+                "title": "oral exam 3",
                 "release": "May 13 2026",
-                "link": ""
+                "link": "https://docs.google.com/document/d/1bveD5FbUumhQ9QAA2yNqq3hi9Wgl9eABu_yq1Zh7iCE/edit?usp=sharing"
             },
             "mon": [
                 {
-                    "type": "lecture",
-                    "title": "expectimax",
+                    "type": "activity",
+                    "title": "oral exam 3",
                     "release": "May 11 2026",
-                    "link": ""
+                    "link": "https://docs.google.com/document/d/1bveD5FbUumhQ9QAA2yNqq3hi9Wgl9eABu_yq1Zh7iCE/edit?usp=sharing"
                 }
             ],
             "thu": [
                 {
-                    "type": "lecture",
-                    "title": "final thoughts",
+                    "type": "activity",
+                    "title": "final exam study guide",
                     "release": "May 14 2026",
-                    "link": ""
+                    "link": "https://docs.google.com/document/d/1XN9Jxbea8ZbALsQMk_M_FKxacCWqk9UkKpesEy0Njk8/edit?usp=drive_link"
                 }
             ]
         }
