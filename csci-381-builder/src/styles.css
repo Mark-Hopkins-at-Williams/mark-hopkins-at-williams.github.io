@@ -12,6 +12,7 @@
   --diver-aqua: #74DDD0;   /* background of the diver logo image (not in palette) */
   --surf-foam: #F2F4EA;    /* shoreline foam in the title box (not in palette) */
   --deep-water: #3BA9BB;   /* deep end of the title box (not in palette) */
+  --deeper-water: #0C4D65; /* far right of the title box, darker still (not in palette) */
   --peach-sand: #EFC7A4;   /* Sun Kiss, nudged toward orange (not in palette) */
 
   /* whole-page background: sand on the left fading to white on the right.
@@ -226,7 +227,8 @@ ul {
     var(--surf-foam) var(--shore),
     var(--diver-aqua) calc(var(--shore) + 9%),
     var(--diver-aqua) 42%,
-    var(--deep-water) 100%
+    var(--deep-water) 75%,
+    var(--deeper-water) 100%
   );
   /* the tide: the foam line washes up the sand and back */
   animation: csci381-tide 7s ease-in-out infinite alternate;
