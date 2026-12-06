@@ -274,7 +274,7 @@ const TeachingAssistants = () => {
           }}
         >
           <TeachingAssistant
-            image="images/mark.png"
+            image="images/mark.jpg"
             name="Mark"
             hours="m 1-3pm"
             hours2="f 1-215pm"
