@@ -65,6 +65,13 @@
       "image": "https://media.giphy.com/media/PFVOx7eDfBT3a6Gw9S/giphy.gif",
       "title": "CSCI 270: Foundations of Artificial Intelligence",
       "description": "Computer science has increasingly set its sights on problems with no obvious prescriptive solution, such as image classification, natural language understanding, and game playing. As it is infeasible to prescriptively identify a cat from a set of pixels, or a winning move from the state of a chess board, tools from the traditional computer science canon of algorithms and system building are often insufficient. Artificial intelligence (AI) techniques have increasingly been leveraged to fill this gap. Rather than explicitly specifying how to solve a task, AI techniques typically take an indirect approach: first describing the task using a standardized representation (e.g., labeled data for supervised machine learning and state spaces for heuristic search), and then employing general-purpose algorithms that operate on the task description. The goal of this course is to introduce the theoretical and practical foundations that will enable students to add AI methodologies to their computational toolbox. It provides the fundamentals for more advanced study of artificial intelligence and machine learning."
+    },
+    {
+      "href": "https://www.cs.williams.edu/~hopkins/csci-381/",
+      "image": "images/deep_learning_logo_wide.png",
+      "title": "CSCI 381: Deep Learning",
+      "description": "This course is an introduction to deep neural networks and how to train them. Beginning with the fundamentals of regression and optimization, the course then surveys a variety of neural network architectures, which may include multilayer feedforward neural networks, convolutional neural networks, recurrent neural networks, and transformer networks. Students will also learn how to use deep learning software such as PyTorch or Tensorflow.",
+      "fullWidth": true
     }
   ]
 }

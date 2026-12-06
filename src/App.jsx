@@ -35,11 +35,11 @@ function CourseCard({ course }) {
     <img
       src={course.image}
       alt={isGif ? 'Animated GIF' : ''}
-      className="w-full h-64 object-contain rounded"
+      className={course.fullWidth ? 'w-full h-auto' : 'w-full h-64 object-contain rounded'}
     />
   )
   return (
-    <div className="flex flex-col items-center bg-white p-2 rounded">
+    <div className={`flex flex-col items-center bg-white p-2 rounded${course.fullWidth ? ' lg:col-span-2' : ''}`}>
       {isGif ? (
         image
       ) : (

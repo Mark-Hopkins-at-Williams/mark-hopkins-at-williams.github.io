@@ -1,0 +1,524 @@
+{
+  "info": [
+    {
+      "id": "info-0",
+      "title": "course policies",
+      "locked": false,
+      "link": "https://docs.google.com/document/d/1lYI1tbEaZdijBIyCv7vVliUh9o1jtWMMUTru0KICLwk/edit?usp=sharing"
+    },
+    {
+      "id": "info-1",
+      "title": "python setup (mac)",
+      "locked": false,
+      "link": "https://docs.google.com/document/d/1iOB2onYeNZtWoph-DOE4yMhWXhqLHsZN58KCBBvjWdY/edit?usp=sharing"
+    },
+    {
+      "id": "info-2",
+      "title": "python setup (windows)",
+      "locked": false,
+      "link": "https://docs.google.com/document/d/1tVzMYLlGGO6EIutM5ASC7ToFlzLv0RHtMzqDnVFyccE/edit?usp=sharing"
+    },
+    {
+      "id": "info-3",
+      "title": "gradescope",
+      "locked": false,
+      "link": "http://www.gradescope.com/"
+    }
+  ],
+  "schedule": [
+    {
+      "id": "week-1",
+      "week": 1,
+      "lab": {
+        "id": "lab-w1",
+        "title": "descent",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "introduction",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1OjcYTo-_b6A209odrMtyc7ibU1wt-moX/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-2",
+      "week": 2,
+      "lab": {
+        "id": "lab-1",
+        "title": "lines/logistics",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "linear regression",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1OjcYTo-_b6A209odrMtyc7ibU1wt-moX/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "regularization",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/15EXfXSpF-mIh61p5zAU6FYMAjOo97YII/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "logistic regression",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1SlLB2FkcNbrP62SzU0qTwXAMSXxka__C/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "optimizing logistic regression",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1Arz3LDTAePwCYuMD6-2yksj1nln-iTgQ/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "limitations of linear models",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1_EfkC_F-TB9BFrdNo9njkIO_7vHGFj4H/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-3",
+      "week": 3,
+      "lab": {
+        "id": "lab-2",
+        "title": "colonels/basic training",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "neural networks",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1DqQiVuSuHvkPoYLlg2B--xcFOe1OVg89/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "activation functions",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1VqGBFDe7snAKAhBra1VnUVb3BbyuU7tp/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "backpropagation",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1XuYixMzsgp4u4qMSLYM8n_uF3HNwRpeB/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "minibatch gradient descent",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1yHAAuQunbk12YhXykVl4BprQKKj7Y1Nt/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "parameter initialization",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1M_mT7UV71emdI_Xdr-Te2BRrvRjjSiA4/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "dropout",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1M_mT7UV71emdI_Xdr-Te2BRrvRjjSiA4/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-4",
+      "week": 4,
+      "lab": {
+        "id": "lab-3",
+        "title": "kernels",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "convolutional neural networks",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/138aRZark3d3Sowpp-sdE9h0_QDfQxxVU/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "higher order kernels",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1JQLp5i9Z3Uoandd0okC2cIC9upwi5YXY/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "padding",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1hl49gU1P2SI9-cMxm5jyCxhkDHOkV5rD/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "pooling",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/17AKdygm9zUkU-FImg7OR48eBdBaQCedp/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "computing convolutions",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1pHrK9mkCQ20wyeGnwGOa04ozp8l-qb44/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-5",
+      "week": 5,
+      "lab": {
+        "id": "lab-4",
+        "title": "dispatches",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "token embeddings",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1FuzJB1dLsMf1HrSPO9C4qvyudFNaRoW9/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "recurrent neural networks",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/12vys3quOX_-mYs1Xh49mWeMaCS9meMJF/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "encoder-decoder models",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1EMOp3gys_a_uWCr4YytSDMk0f76DGHbQ/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "attention",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1EmyKB-UXco2xNA2SnoKXz9Tuezjv_XZ0/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "parallel sequence encoding",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1Tsrt5Tq-gxNbuKYOuWZcUvvU00dakCAB/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "transformer decoders",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1EuCgnBlMbz3oXiOoSncdpaqFSPFV1w04/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-6",
+      "week": 6,
+      "lab": {
+        "id": "lab-5",
+        "title": "dispatches",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "batch and layer normalization",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1AqfJXF581zvgohKhtjqkm_YXGRe0lZNb/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "residual connections",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/19zWne_gLs-3em51Uy0leJfkEItScPrAc/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "multihead attention",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1h6yxAzpSmj0gcQFM2ox46FmvzeNisP1U/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-7",
+      "week": 7,
+      "lab": {
+        "id": "lab-6",
+        "title": "transference",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "foundation models",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1WWsQrZSyZFGPe0Uhe6gdXhi5KwFVwtp2/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "style transfer",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1tAX5da49EVWiLpZ3NqQ17v_USHmkijPd/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "activity",
+          "title": "midterm",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-8",
+      "week": 8,
+      "lab": {
+        "id": "lab-w8",
+        "title": "no lab",
+        "due": "",
+        "release": "",
+        "link": ""
+      },
+      "mon": [
+        {
+          "type": "holiday",
+          "title": "spring break",
+          "release": "",
+          "link": ""
+        }
+      ],
+      "thu": [
+        {
+          "type": "holiday",
+          "title": "spring break",
+          "release": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "week-9",
+      "week": 9,
+      "lab": {
+        "id": "lab-w9",
+        "title": "no lab",
+        "due": "",
+        "release": "",
+        "link": ""
+      },
+      "mon": [
+        {
+          "type": "holiday",
+          "title": "spring break",
+          "release": "",
+          "link": ""
+        }
+      ],
+      "thu": [
+        {
+          "type": "holiday",
+          "title": "spring break",
+          "release": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "week-10",
+      "week": 10,
+      "lab": {
+        "id": "lab-7",
+        "title": "lab 7",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "lecture 14",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "lecture 15",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-11",
+      "week": 11,
+      "lab": {
+        "id": "lab-8",
+        "title": "lab 8",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "lecture 16",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "lecture 17",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-12",
+      "week": 12,
+      "lab": {
+        "id": "lab-9",
+        "title": "lab 9",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "lecture 18",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "lecture 19",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-13",
+      "week": 13,
+      "lab": {
+        "id": "lab-10",
+        "title": "lab 10",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "lecture 20",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "lecture 21",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-14",
+      "week": 14,
+      "lab": {
+        "id": "lab-11",
+        "title": "lab 11",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "lecture 22",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "lecture 23",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-15",
+      "week": 15,
+      "lab": {
+        "id": "lab-12",
+        "title": "lab 12",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+      },
+      "mon": [
+        {
+          "type": "lecture",
+          "title": "lecture 24",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "lecture 25",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1jMYod0bXDTegN1NCOlSKOYrKqjlHW_wC/view?usp=sharing"
+        }
+      ]
+    }
+  ]
+}
