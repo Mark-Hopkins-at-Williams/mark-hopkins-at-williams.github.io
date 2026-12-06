@@ -161,8 +161,8 @@ const Welcome = () => {
         justifyContent: "center",
       }}
     >
+      {/* no background of its own: the wave is drawn by the whole header */}
       <div
-        className="csci381-welcome-box"
         style={{
           display: "flex",
           flexFlow: "row nowrap",
@@ -181,7 +181,8 @@ const Welcome = () => {
         <img
           src="images/deep_learning_logo_cutout.png"
           alt="deep learning logo"
-          style={{ height: "calc(140 * var(--u))" }}
+          // mirrored so the diver heads right, out toward the deep water
+          style={{ height: "calc(140 * var(--u))", transform: "scaleX(-1)" }}
         />
         <div
           className="csci381-welcome"
@@ -237,8 +238,9 @@ const TeachingAssistant = ({
       <div
         style={{
           width: "calc(100 * var(--u))",
-          fontFamily: '"Aladin", cursive',
-          fontSize: "calc(29 * var(--u))",
+          fontFamily: '"Zalando Sans", "sans-serif',
+          fontWeight: "bold",
+          fontSize: "calc(26 * var(--u))",
         }}
       >
         {name.toLowerCase()}
@@ -253,7 +255,7 @@ const TeachingAssistant = ({
 
 const TeachingAssistants = () => {
   return (
-    <div className="teaching-assistants">
+    <div className="teaching-assistants csci381-ta-card">
       <div
         style={{
           display: "flex",
@@ -332,7 +334,7 @@ const LabAssignment = ({ type, title, link, release }) => {
           border: "5px solid transparent",
           backgroundClip: "padding-box",
           margin: "0",
-          padding: "2px",
+          padding: "16px 2px",
           width: "100%",
           height: "100%",
           boxSizing: "border-box",
@@ -584,8 +586,9 @@ function csci381() {
           paddingBottom: "20px",
         }}
       >
+        {/* the wave runs across the whole header; the TAs sit on a white card on top */}
         <div
-          className="csci381-header"
+          className="csci381-header csci381-welcome-box csci381-welcome-box-wide"
           style={{
             display: "flex",
             flexFlow: "row nowrap",
