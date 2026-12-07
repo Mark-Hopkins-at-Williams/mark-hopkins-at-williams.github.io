@@ -151,6 +151,14 @@ ul {
   color: var(--col-ink, var(--locked-ink));
 }
 
+/* every schedule row, the column headings included, uses the same column
+   gap and side padding, so the headings stay centred over the cards' columns */
+.csci381-schedule-row {
+  column-gap: var(--week-gap);
+  padding-left: var(--week-gap);
+  padding-right: var(--week-gap);
+}
+
 /* Schedule columns, shore to sea: sand, seagrass, surf, deep water */
 /* --col-neon: hover color, a saturated "neon" version of the column color */
 .csci381-schedule-row > :nth-child(1) { --col: var(--cuban-sand);  --col-ink: var(--deep-sea); --col-neon: #FFB15C; }
@@ -162,7 +170,7 @@ ul {
 .csci381-week {
   background-color: color-mix(in srgb, white 45%, transparent);
   border-radius: 0; /* hard corners, like the TA card and the right end of the header */
-  padding: 6px;
+  padding: var(--week-gap);
   margin: 6px 0;
   box-shadow: 0 1px 4px color-mix(in srgb, var(--deep-sea) 20%, transparent);
 }
@@ -413,6 +421,9 @@ ul {
 .csci381-colorblock {
   /* no side padding, so the week cards line up with the header and info box */
   padding: 10px 0;
+  /* the one gap used inside every week card: around its edge, between its
+     columns, and between stacked lectures */
+  --week-gap: 8px;
   flex-grow: 1;
   flex-shrink: 1;
 }

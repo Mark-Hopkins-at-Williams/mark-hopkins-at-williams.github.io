@@ -303,8 +303,6 @@ const WeekItem = ({ title }) => {
       <div
         className={"csci381-text csci381-weeklabel"}
         style={{
-          borderStyle: "solid 2px black",
-          margin: "2px",
           padding: "2px",
           alignContent: "center",
         }}
@@ -331,8 +329,6 @@ const LabAssignment = ({ type, title, link, release }) => {
             : "csci381-lab-text csci381-lab"
         }
         style={{
-          border: "5px solid transparent",
-          backgroundClip: "padding-box",
           margin: "0",
           padding: "16px 2px",
           width: "100%",
@@ -379,9 +375,6 @@ const SlideDeck = ({ type, title, link, release }) => {
           locked ? "csci381-text csci381-locked" : "csci381-text csci381-button"
         }
         style={{
-          border: "solid 2px transparent",
-          backgroundClip: "padding-box",
-          margin: "2px",
           padding: "2px",
         }}
       >
@@ -486,6 +479,7 @@ const Schedule = () => {
                   display: "flex",
                   flexFlow: "column nowrap",
                   justifyContent: "stretch",
+                  gap: "var(--week-gap)",
                   height: "100%",
                 }}
               >
@@ -503,6 +497,7 @@ const Schedule = () => {
                   display: "flex",
                   flexFlow: "column nowrap",
                   justifyContent: "stretch",
+                  gap: "var(--week-gap)",
                   height: "100%",
                 }}
               >
