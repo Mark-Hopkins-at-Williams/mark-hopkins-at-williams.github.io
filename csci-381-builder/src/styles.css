@@ -411,8 +411,8 @@ ul {
 
 
 .csci381-colorblock {
-  padding: 10px;
-  padding-top: 10px;
+  /* no side padding, so the week cards line up with the header and info box */
+  padding: 10px 0;
   flex-grow: 1;
   flex-shrink: 1;
 }
