@@ -158,10 +158,10 @@ ul {
 .csci381-schedule-row > :nth-child(3) { --col: var(--aqua-splash); --col-ink: var(--deep-sea); --col-neon: #2DF5F0; }
 .csci381-schedule-row > :nth-child(4) { --col: var(--niagara);     --col-ink: white;           --col-neon: #2E9BFF; }
 
-/* Each week of the schedule sits on its own rounded, translucent card */
+/* Each week of the schedule sits on its own translucent card */
 .csci381-week {
   background-color: color-mix(in srgb, white 45%, transparent);
-  border-radius: 12px;
+  border-radius: 0; /* hard corners, like the TA card and the right end of the header */
   padding: 6px;
   margin: 6px 0;
   box-shadow: 0 1px 4px color-mix(in srgb, var(--deep-sea) 20%, transparent);
