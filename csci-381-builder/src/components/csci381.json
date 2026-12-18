@@ -61,7 +61,7 @@
           "type": "lecture",
           "title": "linear regression",
           "release": "Dec 5 2026",
-          "link": ""
+          "link": "https://drive.google.com/file/d/1OjcYTo-_b6A209odrMtyc7ibU1wt-moX/view?usp=sharing"
         },
         {
           "type": "lecture",
@@ -132,13 +132,13 @@
           "type": "lecture",
           "title": "parameter initialization",
           "release": "Dec 5 2026",
-          "link": "https://drive.google.com/file/d/1M_mT7UV71emdI_Xdr-Te2BRrvRjjSiA4/view?usp=sharing"
+          "link": "https://drive.google.com/file/d/1cLXGZ1Awjw9XnRzegtjCud9TuMzdDCJz/view?usp=sharing"
         },
         {
           "type": "lecture",
           "title": "dropout",
           "release": "Dec 5 2026",
-          "link": ""
+          "link": "https://drive.google.com/file/d/1M_mT7UV71emdI_Xdr-Te2BRrvRjjSiA4/view?usp=sharing"
         }
       ]
     },
