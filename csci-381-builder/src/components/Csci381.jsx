@@ -299,14 +299,14 @@ const TeachingAssistants = () => {
 
 // How a schedule card looks:
 //   "off"    - a day off (spring break etc.): washed-out column color
-//   "locked" - not yet released: washed-out column color
-//   "static" - released but nothing to link to: full column color, no hover
+//   "static" - nothing to link to (released or not): full column color, no hover
+//   "locked" - has a link but not yet released: washed-out column color
 //   "linked" - released with a link: full column color, highlights on hover
 function cardState({ off, link, release }) {
   if (off) return "off";
+  if (!link) return "static";
   const released = release ? getNow() > new Date(release) : false;
-  if (!released) return "locked";
-  return link ? "linked" : "static";
+  return released ? "linked" : "locked";
 }
 
 const WeekItem = ({ title }) => {

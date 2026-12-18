@@ -140,7 +140,7 @@ ul {
   color: var(--col-ink, var(--deep-sea));
 }
 
-/* released but nothing to link to: looks like the rest of the column, no hover */
+/* nothing to link to: looks like the rest of the column, no hover */
 .csci381-static {
   background-color: var(--col, var(--button-bg));
   color: var(--col-ink, white)
