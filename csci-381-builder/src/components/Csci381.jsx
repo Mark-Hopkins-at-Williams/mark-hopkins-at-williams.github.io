@@ -382,7 +382,8 @@ const SlideDeck = ({ type, title, link, release, off }) => {
     quiz: "💪",
   };
 
-  const icon = iconMap[type] ?? "";
+  // content with nothing to link to yet gets a lock instead of its type icon
+  const icon = state === "static" ? "🔒" : (iconMap[type] ?? "");
 
   const renderContent = () => {
     return (
