@@ -310,6 +310,7 @@
       "lab": {
         "id": "lab-w8",
         "title": "no lab",
+        "off": true,
         "due": "",
         "release": "",
         "link": ""
@@ -318,6 +319,7 @@
         {
           "type": "holiday",
           "title": "spring break",
+          "off": true,
           "release": "",
           "link": ""
         }
@@ -326,6 +328,7 @@
         {
           "type": "holiday",
           "title": "spring break",
+          "off": true,
           "release": "",
           "link": ""
         }
@@ -337,6 +340,7 @@
       "lab": {
         "id": "lab-w9",
         "title": "no lab",
+        "off": true,
         "due": "",
         "release": "",
         "link": ""
@@ -345,6 +349,7 @@
         {
           "type": "holiday",
           "title": "spring break",
+          "off": true,
           "release": "",
           "link": ""
         }
@@ -353,6 +358,7 @@
         {
           "type": "holiday",
           "title": "spring break",
+          "off": true,
           "release": "",
           "link": ""
         }

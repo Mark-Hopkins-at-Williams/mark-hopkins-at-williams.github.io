@@ -297,6 +297,18 @@ const TeachingAssistants = () => {
   );
 };
 
+// How a schedule card looks:
+//   "off"    - a day off (spring break etc.): washed-out column color
+//   "locked" - not yet released: washed-out column color
+//   "static" - released but nothing to link to: full column color, no hover
+//   "linked" - released with a link: full column color, highlights on hover
+function cardState({ off, link, release }) {
+  if (off) return "off";
+  const released = release ? getNow() > new Date(release) : false;
+  if (!released) return "locked";
+  return link ? "linked" : "static";
+}
+
 const WeekItem = ({ title }) => {
   const renderContent = () => {
     return (
@@ -315,19 +327,19 @@ const WeekItem = ({ title }) => {
   return renderContent();
 };
 
-const LabAssignment = ({ type, title, link, release }) => {
-  const now = getNow();
-  const released = release ? now > new Date(release) : false;
-  const locked = !released || !link;
+const LabAssignment = ({ title, link, release, off }) => {
+  const state = cardState({ off, link, release });
+  const stateClass = {
+    off: "csci381-locked",
+    locked: "csci381-locked",
+    static: "csci381-static",
+    linked: "csci381-lab",
+  }[state];
 
   const renderContent = () => {
     return (
       <div
-        className={
-          locked
-            ? "csci381-lab-text csci381-locked"
-            : "csci381-lab-text csci381-lab"
-        }
+        className={`csci381-lab-text ${stateClass}`}
         style={{
           margin: "0",
           padding: "16px 2px",
@@ -342,7 +354,7 @@ const LabAssignment = ({ type, title, link, release }) => {
     );
   };
 
-  return !locked ? (
+  return state === "linked" ? (
     <a href={link} target="_blank">
       {renderContent()}
     </a>
@@ -351,11 +363,15 @@ const LabAssignment = ({ type, title, link, release }) => {
   );
 };
 
-const SlideDeck = ({ type, title, link, release }) => {
+const SlideDeck = ({ type, title, link, release, off }) => {
   const [previewOpen, setPreviewOpen] = useState(false);
-  const now = getNow();
-  const released = release ? now > new Date(release) : false;
-  const locked = !released || !link;
+  const state = cardState({ off, link, release });
+  const stateClass = {
+    off: "csci381-locked",
+    locked: "csci381-locked",
+    static: "csci381-static",
+    linked: "csci381-button",
+  }[state];
   const iconMap = {
     lecture: "👨‍🏫",
     activity: "✍️",
@@ -371,9 +387,7 @@ const SlideDeck = ({ type, title, link, release }) => {
   const renderContent = () => {
     return (
       <div
-        className={
-          locked ? "csci381-text csci381-locked" : "csci381-text csci381-button"
-        }
+        className={`csci381-text ${stateClass}`}
         style={{
           padding: "2px",
         }}
@@ -385,7 +399,7 @@ const SlideDeck = ({ type, title, link, release }) => {
     );
   };
 
-  if (locked) return renderContent();
+  if (state !== "linked") return renderContent();
 
   if (type === "lecture") {
     return (
@@ -489,6 +503,7 @@ const Schedule = () => {
                     title={content.title}
                     link={content.link}
                     release={content.release}
+                    off={content.off}
                   />
                 ))}
               </div>
@@ -507,14 +522,15 @@ const Schedule = () => {
                     title={content.title}
                     link={content.link}
                     release={content.release}
+                    off={content.off}
                   />
                 ))}
               </div>
               <LabAssignment
-                type={week.lab.type}
                 title={week.lab.title}
                 link={week.lab.link}
                 release={week.lab.release}
+                off={week.lab.off}
               />
             </div>
           ))}

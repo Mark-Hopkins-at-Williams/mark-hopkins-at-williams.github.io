@@ -140,8 +140,14 @@ ul {
   color: var(--col-ink, var(--deep-sea));
 }
 
+/* released but nothing to link to: looks like the rest of the column, no hover */
+.csci381-static {
+  background-color: var(--col, var(--button-bg));
+  color: var(--col-ink, white)
+}
+
 .csci381-locked {
-  /* not yet released: a washed-out version of the column color */
+  /* not yet released, or a day off: a washed-out version of the column color */
   background-color: color-mix(in srgb, var(--col, var(--locked-bg)) 35%, var(--page-bg));
   color: var(--locked-ink)
 }
