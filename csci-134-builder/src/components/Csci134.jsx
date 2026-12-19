@@ -198,7 +198,7 @@ const Welcome = () => {
   );
 };
 
-const TeachingAssistant = ({ image, name, hours, hours2, where, link }) => {
+const TeachingAssistant = ({ image, name, hours, where, link }) => {
   const photo = (
     <img
       src={image}
@@ -236,8 +236,9 @@ const TeachingAssistant = ({ image, name, hours, hours2, where, link }) => {
       >
         {name.toLowerCase()}
       </div>
-      <div>{hours.toLowerCase()}</div>
-      {hours2 ? <div>{hours2.toLowerCase()}</div> : <div></div>}
+      {hours.map((slot) => (
+        <div key={slot}>{slot.toLowerCase()}</div>
+      ))}
       <div>{where.toLowerCase()}</div>
     </div>
   );
@@ -267,32 +268,16 @@ const TeachingAssistants = () => {
             justifyContent: "space-evenly",
           }}
         >
-          <TeachingAssistant
-            image="images/jeannie.jpg"
-            name="Jeannie"
-            hours="wed 2-330pm"
-            where="tcl 305"
-          />
-          <TeachingAssistant
-            image="images/lida.jpg"
-            name="Lida"
-            hours=""
-            where="tcl 205"
-          />
-          <TeachingAssistant
-            image="images/mark.png"
-            name="Mark"
-            hours="thu 230-4pm"
-            where="tcl 307"
-            link="https://www.cs.williams.edu/~hopkins/"
-          />
-          <TeachingAssistant
-            image="images/beaker.png"
-            name="tas"
-            hours2="wed 430-6pm"
-            hours="mon-thu 7-10pm"
-            where="tcl 216/217"
-          />
+          {courseData.staff.map((person) => (
+            <TeachingAssistant
+              key={person.id}
+              image={person.image}
+              name={person.name}
+              hours={person.hours}
+              where={person.where}
+              link={person.link}
+            />
+          ))}
         </div>
         <div style={{ flexGrow: 1, flexShrink: 1 }}></div>
       </div>

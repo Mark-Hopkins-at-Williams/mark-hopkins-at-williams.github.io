@@ -1,4 +1,35 @@
 {
+    "staff": [
+        {
+            "id": "staff-0",
+            "name": "Jeannie",
+            "image": "images/jeannie.jpg",
+            "hours": ["wed 2-330pm"],
+            "where": "tcl 305"
+        },
+        {
+            "id": "staff-1",
+            "name": "Lida",
+            "image": "images/lida.jpg",
+            "hours": [],
+            "where": "tcl 205"
+        },
+        {
+            "id": "staff-2",
+            "name": "Mark",
+            "image": "images/mark.png",
+            "hours": ["thu 230-4pm"],
+            "where": "tcl 307",
+            "link": "https://www.cs.williams.edu/~hopkins/"
+        },
+        {
+            "id": "staff-3",
+            "name": "tas",
+            "image": "images/beaker.png",
+            "hours": ["mon-thu 7-10pm", "wed 430-6pm"],
+            "where": "tcl 216/217"
+        }
+    ],
     "info": [
         {
             "id": "info-0",

@@ -1,4 +1,35 @@
 {
+    "staff": [
+        {
+            "id": "staff-0",
+            "name": "Mark",
+            "image": "images/mark.png",
+            "hours": ["m 1-3pm", "f 1-215pm"],
+            "where": "tcl 307",
+            "link": "https://www.cs.williams.edu/~hopkins/"
+        },
+        {
+            "id": "staff-1",
+            "name": "Charlie",
+            "image": "images/charlie.jpg",
+            "hours": ["su 8-10pm", "m 8-10pm", "tu 8-10pm"],
+            "where": "unix lab"
+        },
+        {
+            "id": "staff-2",
+            "name": "Jasper",
+            "image": "images/jasper.jpg",
+            "hours": ["f 7-9pm", "sa 7-10pm"],
+            "where": "unix lab"
+        },
+        {
+            "id": "staff-3",
+            "name": "Josh",
+            "image": "images/josh.jpg",
+            "hours": ["m 5-7pm", "f 5-7pm"],
+            "where": "unix lab"
+        }
+    ],
     "info": [
         {
             "id": "info-0",

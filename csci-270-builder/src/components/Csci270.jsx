@@ -182,15 +182,7 @@ const Welcome = () => {
   );
 };
 
-const TeachingAssistant = ({
-  image,
-  name,
-  hours,
-  hours2,
-  hours3,
-  where,
-  link,
-}) => {
+const TeachingAssistant = ({ image, name, hours, where, link }) => {
   const photo = (
     <img
       src={image}
@@ -228,9 +220,9 @@ const TeachingAssistant = ({
       >
         {name.toLowerCase()}
       </div>
-      <div>{hours.toLowerCase()}</div>
-      {hours2 ? <div>{hours2.toLowerCase()}</div> : <div></div>}
-      {hours3 ? <div>{hours3.toLowerCase()}</div> : <div></div>}
+      {hours.map((slot) => (
+        <div key={slot}>{slot.toLowerCase()}</div>
+      ))}
       <div>{where.toLowerCase()}</div>
     </div>
   );
@@ -255,37 +247,16 @@ const TeachingAssistants = () => {
             justifyContent: "space-evenly",
           }}
         >
-          <TeachingAssistant
-            image="images/mark.png"
-            name="Mark"
-            hours="m 1-3pm"
-            hours2="f 1-215pm"
-            where="tcl 307"
-            link="https://www.cs.williams.edu/~hopkins/"
-          />
-
-          <TeachingAssistant
-            image="images/charlie.jpg"
-            name="Charlie"
-            hours="su 8-10pm"
-            hours2="m 8-10pm"
-            hours3="tu 8-10pm"
-            where="unix lab"
-          />
-          <TeachingAssistant
-            image="images/jasper.jpg"
-            name="Jasper"
-            hours="f 7-9pm"
-            hours2="sa 7-10pm"
-            where="unix lab"
-          />
-          <TeachingAssistant
-            image="images/josh.jpg"
-            name="Josh"
-            hours="m 5-7pm"
-            hours2="f 5-7pm"
-            where="unix lab"
-          />
+          {courseData.staff.map((person) => (
+            <TeachingAssistant
+              key={person.id}
+              image={person.image}
+              name={person.name}
+              hours={person.hours}
+              where={person.where}
+              link={person.link}
+            />
+          ))}
         </div>
         <div style={{ flexGrow: 1, flexShrink: 1 }}></div>
       </div>
