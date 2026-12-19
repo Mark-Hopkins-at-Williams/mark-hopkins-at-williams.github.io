@@ -369,7 +369,7 @@
       "week": 10,
       "lab": {
         "id": "lab-7",
-        "title": "lab 7",
+        "title": "project proposal",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""
@@ -396,7 +396,7 @@
       "week": 11,
       "lab": {
         "id": "lab-8",
-        "title": "lab 8",
+        "title": "blackjack",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""
@@ -423,7 +423,7 @@
       "week": 12,
       "lab": {
         "id": "lab-9",
-        "title": "lab 9",
+        "title": "project update",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""
@@ -477,7 +477,7 @@
       "week": 14,
       "lab": {
         "id": "lab-11",
-        "title": "lab 11",
+        "title": "project report",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""
@@ -504,7 +504,7 @@
       "week": 15,
       "lab": {
         "id": "lab-12",
-        "title": "lab 12",
+        "title": "project presentation",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""
@@ -512,7 +512,7 @@
       "mon": [
         {
           "type": "lecture",
-          "title": "lecture 24",
+          "title": "presentation slots",
           "release": "Dec 5 2026",
           "link": ""
         }
@@ -520,7 +520,7 @@
       "thu": [
         {
           "type": "lecture",
-          "title": "lecture 25",
+          "title": "presentation slots",
           "release": "Dec 5 2026",
           "link": ""
         }

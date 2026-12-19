@@ -276,8 +276,8 @@ const TeachingAssistants = () => {
           <TeachingAssistant
             image="images/mark.jpg"
             name="Mark"
-            hours="m 1-3pm"
-            hours2="f 1-215pm"
+            hours="m 230-4pm"
+            hours2="th 1030-noon"
             where="tcl 307"
             link="https://www.cs.williams.edu/~hopkins/"
           />
@@ -285,9 +285,7 @@ const TeachingAssistants = () => {
           <TeachingAssistant
             image="images/charlie.jpg"
             name="Charlie"
-            hours="su 8-10pm"
-            hours2="m 8-10pm"
-            hours3="tu 8-10pm"
+            hours="tbd"
             where="unix lab"
           />
         </div>
