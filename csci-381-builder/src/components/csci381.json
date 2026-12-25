@@ -51,10 +51,10 @@
       "week": 2,
       "lab": {
         "id": "lab-1",
-        "title": "lines/logistics",
+        "title": "lines",
         "due": "",
         "release": "Dec 5 2026",
-        "link": "labs/lines-logistics.zip"
+        "link": "labs/lines.zip"
       },
       "mon": [
         {
@@ -96,10 +96,10 @@
       "week": 3,
       "lab": {
         "id": "lab-2",
-        "title": "colonels/basic training",
+        "title": "logistics",
         "due": "",
         "release": "Dec 5 2026",
-        "link": "labs/colonels-basic-training.zip"
+        "link": "labs/logistics.zip"
       },
       "mon": [
         {
@@ -147,10 +147,10 @@
       "week": 4,
       "lab": {
         "id": "lab-3",
-        "title": "kernels",
+        "title": "colonels/basic training",
         "due": "",
         "release": "Dec 5 2026",
-        "link": "labs/kernels.zip"
+        "link": "labs/colonels-basic-training.zip"
       },
       "mon": [
         {
@@ -192,10 +192,10 @@
       "week": 5,
       "lab": {
         "id": "lab-4",
-        "title": "dispatches",
+        "title": "kernels",
         "due": "",
         "release": "Dec 5 2026",
-        "link": "labs/dispatches.zip"
+        "link": "labs/kernels.zip"
       },
       "mon": [
         {
@@ -276,10 +276,10 @@
       "week": 7,
       "lab": {
         "id": "lab-6",
-        "title": "transference",
+        "title": "dispatches",
         "due": "",
         "release": "Dec 5 2026",
-        "link": "labs/transference.zip"
+        "link": "labs/dispatches.zip"
       },
       "mon": [
         {
@@ -369,10 +369,10 @@
       "week": 10,
       "lab": {
         "id": "lab-7",
-        "title": "project proposal",
+        "title": "transference",
         "due": "",
         "release": "Dec 5 2026",
-        "link": ""
+        "link": "labs/transference.zip"
       },
       "mon": [
         {
@@ -396,7 +396,7 @@
       "week": 11,
       "lab": {
         "id": "lab-8",
-        "title": "blackjack",
+        "title": "project proposal",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""
@@ -423,7 +423,7 @@
       "week": 12,
       "lab": {
         "id": "lab-9",
-        "title": "project update",
+        "title": "blackjack",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""
@@ -450,7 +450,7 @@
       "week": 13,
       "lab": {
         "id": "lab-10",
-        "title": "lab 10",
+        "title": "project update",
         "due": "",
         "release": "Dec 5 2026",
         "link": ""

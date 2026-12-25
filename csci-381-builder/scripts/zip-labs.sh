@@ -31,5 +31,4 @@ bundle() {
   rm -rf "$tmp"
   echo "$OUT/${out}.zip"
 }
-bundle lines-logistics lines logistics
 bundle colonels-basic-training colonels basic-training
