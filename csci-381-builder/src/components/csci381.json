@@ -59,7 +59,7 @@
       "mon": [
         {
           "type": "lecture",
-          "title": "linear regression",
+          "title": "regression (part 1)",
           "release": "Dec 5 2026",
           "link": "https://drive.google.com/file/d/1Dh85wh1lPdCpFXBqi9K7L-9hXglTDWgK/view?usp=sharing"
         },
@@ -74,6 +74,12 @@
           "title": "normal and laplace distributions",
           "release": "Dec 5 2026",
           "link": "https://drive.google.com/file/d/1ecziLfpYx3oBMw1cvxcOeZd-HJMqw1f8/view?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "regression (part 2)",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1d-nJyHDZTW-RBId1nQtLbESLlm-DQErI/view?usp=sharing"
         },
         {
           "type": "lecture",
