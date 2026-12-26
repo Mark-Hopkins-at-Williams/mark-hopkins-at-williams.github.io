@@ -80,15 +80,21 @@
           "title": "regression (part 2)",
           "release": "Dec 5 2026",
           "link": "https://drive.google.com/file/d/1d-nJyHDZTW-RBId1nQtLbESLlm-DQErI/view?usp=sharing"
+        }
+      ],
+      "thu": [
+        {
+          "type": "lecture",
+          "title": "estimation for linear regression",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1rcumUMQr3F5W-irj-tE8dV6xoBHbMz1l/view?usp=sharing"
         },
         {
           "type": "lecture",
           "title": "regularization",
           "release": "Dec 5 2026",
           "link": "https://drive.google.com/file/d/15EXfXSpF-mIh61p5zAU6FYMAjOo97YII/view?usp=sharing"
-        }
-      ],
-      "thu": [
+        },
         {
           "type": "lecture",
           "title": "logistic regression",
