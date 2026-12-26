@@ -93,8 +93,27 @@
           "type": "lecture",
           "title": "regularization",
           "release": "Dec 5 2026",
-          "link": "https://drive.google.com/file/d/15EXfXSpF-mIh61p5zAU6FYMAjOo97YII/view?usp=sharing"
+          "link": "https://drive.google.com/file/d/17-dgFXBgkYJKhVtapqKcp9AWmH59jrgz/view?usp=sharing"
         },
+        {
+          "type": "activity",
+          "title": "lassoing lasso",
+          "release": "Dec 5 2026",
+          "link": "https://docs.google.com/document/d/1FAZpHMNJVdsoWkxUKtsWHMjqOMIh3PAayd_TZshpKCY/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "week-3",
+      "week": 3,
+      "lab": {
+        "id": "lab-2",
+        "title": "logistics",
+        "due": "",
+        "release": "Dec 5 2026",
+        "link": "labs/logistics.zip"
+      },
+      "mon": [
         {
           "type": "lecture",
           "title": "logistic regression",
@@ -112,20 +131,7 @@
           "title": "limitations of linear models",
           "release": "Dec 5 2026",
           "link": "https://drive.google.com/file/d/1_EfkC_F-TB9BFrdNo9njkIO_7vHGFj4H/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "id": "week-3",
-      "week": 3,
-      "lab": {
-        "id": "lab-2",
-        "title": "logistics",
-        "due": "",
-        "release": "Dec 5 2026",
-        "link": "labs/logistics.zip"
-      },
-      "mon": [
+        },
         {
           "type": "lecture",
           "title": "neural networks",
