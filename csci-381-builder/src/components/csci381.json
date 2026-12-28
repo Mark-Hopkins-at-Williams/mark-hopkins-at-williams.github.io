@@ -100,6 +100,12 @@
           "title": "lassoing lasso",
           "release": "Dec 5 2026",
           "link": "https://docs.google.com/document/d/1FAZpHMNJVdsoWkxUKtsWHMjqOMIh3PAayd_TZshpKCY/edit?usp=sharing"
+        },
+        {
+          "type": "lecture",
+          "title": "gradient computation for linear regression",
+          "release": "Dec 5 2026",
+          "link": "https://drive.google.com/file/d/1EXG4dN0GJl0zaYuIBdkds5gN9CPYtaOa/view?usp=sharing"
         }
       ]
     },
